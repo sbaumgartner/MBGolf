@@ -1,0 +1,15 @@
+{
+  "name": "mbgolfers-website",
+  "version": "1.0.0",
+  "description": "MBGolfers - Golf play group management platform",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "deploy": "npx ampx sandbox",
+    "deploy:prod": "npx ampx pipeline-deploy --branch main"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.6.1",
+    "@aws-amplify/backend-cli": "^1.6.1"
+  }
+}

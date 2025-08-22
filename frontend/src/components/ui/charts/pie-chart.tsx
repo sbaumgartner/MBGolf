@@ -1,7 +1,7 @@
 "use client"
 
-import React from "react"
-import { PieChart as RechartsPieChart, Pie, Cell, Legend, ResponsiveContainer } from "recharts"
+// import React from "react"
+import { PieChart as RechartsPieChart, Pie, Cell, Legend } from "recharts"
 import { 
   ChartContainer,
   ChartTooltip, 

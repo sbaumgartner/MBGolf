@@ -32,9 +32,9 @@ export function LoginPage() {
         }}></div>
         
         <div className="mb-8 relative z-10">
-          <h1 className="mb-2 text-4xl font-medium text-white">TaskMaster</h1>
+          <h1 className="mb-2 text-4xl font-medium text-white">MBGolfers</h1>
           <p className="text-lg text-white/80">
-            A powerful task management application to keep you organized and productive.
+            Manage your golf play groups, organize events, and track your scores with fellow golfers.
           </p>
         </div>
       </div>
@@ -71,9 +71,9 @@ export function LoginPage() {
               Header() {
                 return (
                   <div className="space-y-2 mb-2 ml-8">
-                    <h2 className="text-3xl font-medium text-black">Sign Up</h2>
+                    <h2 className="text-3xl font-medium text-black">Join MBGolfers</h2>
                     <p className="text-muted-foreground text-sm">
-                      Create a new account to get started
+                      Create your account and start participating in golf events
                     </p>
                   </div>
                 );

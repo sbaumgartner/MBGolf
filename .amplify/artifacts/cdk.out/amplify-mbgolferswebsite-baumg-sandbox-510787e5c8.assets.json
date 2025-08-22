@@ -1,0 +1,34 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "00f149a0166fca714da6bc74cb8828295a7507b04961de7a65f8e9ecddf545a2": {
+      "displayName": "auth Nested Stack Template",
+      "source": {
+        "path": "amplifymbgolferswebsitebaumgsandbox510787e5c8authBA6549B3.nested.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-66df2944": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "00f149a0166fca714da6bc74cb8828295a7507b04961de7a65f8e9ecddf545a2.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "12230ba4dc364f41319c57348c15a818ecfcb5fa0d16ef143fca0252601aaec8": {
+      "displayName": "amplify-mbgolferswebsite-baumg-sandbox-510787e5c8 Template",
+      "source": {
+        "path": "amplify-mbgolferswebsite-baumg-sandbox-510787e5c8.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-9795f65b": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "12230ba4dc364f41319c57348c15a818ecfcb5fa0d16ef143fca0252601aaec8.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}

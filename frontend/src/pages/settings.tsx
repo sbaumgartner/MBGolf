@@ -1,4 +1,4 @@
-import { useState } from 'react'
+// import { useState } from 'react'
 import { useAppStore } from '@/store/app-store'
 
 import {
@@ -22,7 +22,7 @@ import { Switch } from '@/components/ui/switch'
 
 export function SettingsPage() {
   const { user } = useAppStore()
-  const [activeTab, setActiveTab] = useState('account')
+  // const [activeTab, setActiveTab] = useState('account')
 
   return (
     <div className="space-y-6">
@@ -34,7 +34,7 @@ export function SettingsPage() {
       </div>
       <Separator />
       
-      <Tabs defaultValue="account" className="w-full" onValueChange={setActiveTab}>
+      <Tabs defaultValue="account" className="w-full">
         <TabsList className="grid w-full max-w-md grid-cols-3">
           <TabsTrigger value="account">Account</TabsTrigger>
           <TabsTrigger value="notifications">Notifications</TabsTrigger>

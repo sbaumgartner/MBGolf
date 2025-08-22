@@ -1,0 +1,45 @@
+{
+  "auth": {
+    "user_pool_id": "us-east-1_KkCvVFu6p",
+    "aws_region": "us-east-1",
+    "user_pool_client_id": "3i5ht65toqivalop0147m27282",
+    "identity_pool_id": "us-east-1:c9c4d407-0e09-4fdf-ad42-fd130aeafea5",
+    "mfa_methods": [],
+    "standard_required_attributes": [
+      "email"
+    ],
+    "username_attributes": [
+      "email"
+    ],
+    "user_verification_types": [
+      "email"
+    ],
+    "groups": [
+      {
+        "Admin": {
+          "precedence": 0
+        }
+      },
+      {
+        "PlayGroupAdmin": {
+          "precedence": 1
+        }
+      },
+      {
+        "Player": {
+          "precedence": 2
+        }
+      }
+    ],
+    "mfa_configuration": "NONE",
+    "password_policy": {
+      "min_length": 8,
+      "require_lowercase": true,
+      "require_numbers": true,
+      "require_symbols": true,
+      "require_uppercase": true
+    },
+    "unauthenticated_identities_enabled": true
+  },
+  "version": "1.4"
+}

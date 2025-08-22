@@ -5,6 +5,7 @@ import { Plus } from 'lucide-react'
 import { TaskTable } from '@/components/tasks/task-table'
 import { TaskModal } from '@/components/tasks/task-modal'
 import { RadialChart } from '@/components/ui/charts'
+import { AuthTest } from '@/components/auth/auth-test'
 
 // Sample data for radial charts
 const taskStatusData = [
@@ -128,6 +129,11 @@ export function DashboardPage() {
           trendDirection="up"
           subtitle="Out of 16 total tasks"
         />
+      </div>
+      
+      <div className="mt-12">
+        <h3 className="text-lg font-medium mb-4">Authentication Test</h3>
+        <AuthTest />
       </div>
       
       <div className="mt-12">
