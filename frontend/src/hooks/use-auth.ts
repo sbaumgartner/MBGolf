@@ -8,12 +8,19 @@ export function useAuth() {
   const hasInitialized = useRef(false)
 
   useEffect(() => {
-    // Prevent infinite loops by only updating when status actually changes
-    if (authStatus === 'authenticated' && user && !hasInitialized.current) {
+    // Handle authenticated state
+    if (authStatus === 'authenticated' && user) {
       setUser(user)
       hasInitialized.current = true
-    } else if (authStatus === 'unauthenticated' && hasInitialized.current) {
+    } 
+    // Handle unauthenticated state - this sets isLoading to false
+    else if (authStatus === 'unauthenticated') {
       clearUser()
+      hasInitialized.current = true
+    }
+    // Handle configuring state (initial load)
+    else if (authStatus === 'configuring') {
+      // Keep loading state during initial configuration
       hasInitialized.current = false
     }
   }, [authStatus, user, setUser, clearUser])

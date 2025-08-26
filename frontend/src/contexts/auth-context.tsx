@@ -1,4 +1,4 @@
-import { createContext, useContext, ReactNode } from 'react'
+import { createContext, useContext, ReactNode, useMemo } from 'react'
 import { useAppStore } from '@/store/app-store'
 import { MBGolfUser, UserRole } from '@/types/auth'
 
@@ -18,18 +18,31 @@ interface AuthContextType {
 const AuthContext = createContext<AuthContextType | undefined>(undefined)
 
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const authState = useAppStore((state) => ({
-    user: state.user,
-    isAuthenticated: state.isAuthenticated,
-    isLoading: state.isLoading,
-    role: state.role,
-    hasRole: state.hasRole,
-    hasAnyRole: state.hasAnyRole,
-    isAdmin: state.isAdmin,
-    isPlayGroupAdmin: state.isPlayGroupAdmin,
-    isPlayer: state.isPlayer,
-    signOut: state.signOut
-  }))
+  // Use individual selectors to avoid creating new objects on every render
+  const user = useAppStore((state) => state.user)
+  const isAuthenticated = useAppStore((state) => state.isAuthenticated)
+  const isLoading = useAppStore((state) => state.isLoading)
+  const role = useAppStore((state) => state.role)
+  const hasRole = useAppStore((state) => state.hasRole)
+  const hasAnyRole = useAppStore((state) => state.hasAnyRole)
+  const isAdmin = useAppStore((state) => state.isAdmin)
+  const isPlayGroupAdmin = useAppStore((state) => state.isPlayGroupAdmin)
+  const isPlayer = useAppStore((state) => state.isPlayer)
+  const signOut = useAppStore((state) => state.signOut)
+
+  // Memoize the context value to prevent unnecessary re-renders
+  const authState = useMemo(() => ({
+    user,
+    isAuthenticated,
+    isLoading,
+    role,
+    hasRole,
+    hasAnyRole,
+    isAdmin,
+    isPlayGroupAdmin,
+    isPlayer,
+    signOut
+  }), [user, isAuthenticated, isLoading, role, hasRole, hasAnyRole, isAdmin, isPlayGroupAdmin, isPlayer, signOut])
 
   return (
     <AuthContext.Provider value={authState}>
